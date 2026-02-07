@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Assignment Volley</string>
+    <string name="create_new_post">Create New Post</string>
+    <string name="title">Title</string>
+    <string name="body">Body</string>
+    <string name="user_id">User ID</string>
+    <string name="submit_post">Submit Post</string>
+    <string name="view_all_posts">View All Posts</string>
+    <string name="response_details">Response Details</string>
+    <string name="all_posts">All Posts</string>
+    <string name="close">Close</string>
+    <string name="error_fill_all">Please fill all fields</string>
+    <string name="success_created">Post created successfully!</string>
+    <string name="error_prefix">"Error: "</string>
+</resources>
